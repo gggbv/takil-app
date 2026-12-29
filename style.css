@@ -1,0 +1,376 @@
+html, body {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: hidden;
+  overflow-y: auto;
+  touch-action: pan-y;
+  -webkit-overflow-scrolling: touch;
+  -webkit-text-size-adjust: 100%;
+  scroll-behavior: smooth;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  -webkit-tap-highlight-color: transparent;
+}
+
+button, .menu-card, .open-btn, .gift-box, .back-btn, .takil-pill, .takil-icon-btn {
+  touch-action: pan-y;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+input, textarea, select {
+  font-size: 16px;
+  touch-action: pan-y;
+  transition: border-color 0.22s ease, box-shadow 0.22s ease, background 0.22s ease;
+}
+
+input:focus, textarea:focus, select:focus {
+  outline: none;
+  border-color: #e91e63;
+  box-shadow: 0 0 0 4px rgba(233, 30, 99, 0.14);
+  background: #fff;
+}
+
+body {
+  min-height: 100dvh;
+  font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+  background: linear-gradient(135deg, #ffe4ec 0%, #ffb6d5 50%, #ff85b3 100%);
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  padding: 72px 18px 36px;
+  text-align: center;
+  color: #880e4f;
+}
+
+.screen {
+  width: 100%;
+  max-width: 420px;
+  background: rgba(255, 255, 255, 0.78);
+  backdrop-filter: blur(14px);
+  border: 2px solid rgba(255, 255, 255, 0.92);
+  border-radius: 28px;
+  padding: 28px 20px;
+  box-shadow: 0 18px 42px rgba(194, 24, 91, 0.22);
+  touch-action: pan-y;
+}
+
+.hidden {
+  display: none !important;
+}
+
+.rose {
+  font-size: 64px;
+  margin-bottom: 10px;
+}
+
+.title {
+  font-size: 30px;
+  color: #c2185b;
+  margin-bottom: 8px;
+}
+
+.subtitle {
+  font-size: 15px;
+  color: #880e4f;
+  margin-bottom: 24px;
+}
+
+.open-btn {
+  background: linear-gradient(135deg, #ff4d94, #e91e63);
+  color: #fff;
+  border: none;
+  padding: 14px 28px;
+  border-radius: 999px;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 10px 24px rgba(233, 30, 99, 0.35);
+  transition: transform 0.2s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.25s ease;
+}
+
+.open-btn:active {
+  transform: scale(0.95);
+}
+
+.footer-text {
+  margin-top: 22px;
+  font-size: 12px;
+  letter-spacing: 1px;
+  color: #ad1457;
+}
+
+.home-title {
+  color: #c2185b;
+  font-size: 26px;
+  margin-bottom: 6px;
+}
+
+.home-subtitle {
+  color: #880e4f;
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.menu-card {
+  background: rgba(255, 255, 255, 0.94);
+  border: 2px solid #f48fb1;
+  border-radius: 18px;
+  padding: 16px 10px;
+  font-size: 14px;
+  font-weight: 700;
+  color: #ad1457;
+  cursor: pointer;
+  box-shadow: 0 8px 18px rgba(233, 30, 99, 0.14);
+  transition: transform 0.2s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.25s ease;
+}
+
+.menu-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 14px 26px rgba(233, 30, 99, 0.22);
+}
+
+.menu-card:active {
+  transform: scale(0.95);
+}
+
+.back-btn {
+  background: rgba(255, 255, 255, 0.72);
+  border: 2px solid #e91e63;
+  color: #e91e63;
+  padding: 9px 22px;
+  border-radius: 999px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.18s ease, background 0.2s ease;
+}
+
+.back-btn:active {
+  transform: scale(0.95);
+}
+
+.feature-box {
+  margin-bottom: 16px;
+  touch-action: pan-y;
+}
+
+.caption-input {
+  width: 100%;
+  margin: 10px 0;
+  padding: 11px 13px;
+  border: 2px solid #f48fb1;
+  border-radius: 14px;
+  font-size: 14px;
+  background: rgba(255, 255, 255, 0.95);
+  color: #3a162b;
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+  margin-top: 14px;
+}
+
+.gallery-item {
+  background: #fff;
+  border: 1.5px solid #f48fb1;
+  border-radius: 14px;
+  padding: 6px;
+  box-shadow: 0 6px 16px rgba(194, 24, 91, 0.1);
+}
+
+.gallery-item img {
+  width: 100%;
+  height: 110px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.gallery-item p {
+  font-size: 12px;
+  margin-top: 6px;
+  color: #880e4f;
+}
+
+/* ===========================
+   PREMIUM COUPLE CHAT & LOVE WATER
+   =========================== */
+@keyframes takilPopIn {
+  from { opacity: 0; transform: translateY(10px) scale(0.97); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+@keyframes takilWaterShift {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+.takil-chat-shell {
+  border-radius: 24px;
+  padding: 12px;
+  background: linear-gradient(160deg, rgba(255, 228, 238, 0.92), rgba(255, 194, 222, 0.85), rgba(232, 244, 255, 0.88));
+  background-size: 220% 220%;
+  animation: takilWaterShift 9s ease infinite;
+  border: 1.5px solid rgba(255, 255, 255, 0.9);
+  box-shadow: inset 0 0 28px rgba(255, 255, 255, 0.55), 0 14px 30px rgba(194, 24, 91, 0.16);
+}
+
+.takil-chat-topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 10px 12px;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.78);
+  backdrop-filter: blur(10px);
+  margin-bottom: 10px;
+}
+
+.takil-chat-badge { font-size: 13px; font-weight: 800; color: #ad1457; text-align: left; }
+.takil-chat-sub { font-size: 11px; color: #880e4f; text-align: left; opacity: 0.85; }
+.takil-chat-actions { display: flex; gap: 6px; flex-wrap: wrap; }
+
+.takil-pill {
+  border: none;
+  border-radius: 999px;
+  padding: 7px 11px;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  color: #fff;
+  background: linear-gradient(135deg, #ff4d94, #e91e63);
+}
+.takil-pill.accept { background: linear-gradient(135deg, #00b894, #00cec9); }
+.takil-pill.danger { background: linear-gradient(135deg, #ff5252, #c2185b); }
+
+.takil-incoming {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 10px 12px;
+  border-radius: 14px;
+  margin-bottom: 10px;
+  background: #22142b;
+  color: #fff;
+  font-size: 12.5px;
+  font-weight: 700;
+  animation: takilPopIn 0.25s ease;
+}
+
+.takil-call-stage {
+  background: #140d1d;
+  border-radius: 18px;
+  padding: 10px;
+  margin-bottom: 10px;
+  position: relative;
+}
+.takil-call-stage video#remoteVideo {
+  width: 100%;
+  max-height: 190px;
+  border-radius: 12px;
+  background: #000;
+}
+.takil-call-stage video#localVideo {
+  width: 84px;
+  height: 62px;
+  border-radius: 10px;
+  object-fit: cover;
+  margin-top: 8px;
+  border: 1.5px solid #ff85b3;
+}
+
+.takil-messages {
+  height: 230px;
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+  touch-action: pan-y;
+  padding: 10px;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.72);
+  backdrop-filter: blur(8px);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.takil-msg {
+  max-width: 84%;
+  padding: 9px 12px;
+  border-radius: 16px;
+  text-align: left;
+  animation: takilPopIn 0.24s ease;
+  box-shadow: 0 4px 12px rgba(136, 14, 79, 0.08);
+}
+.takil-msg.mine { align-self: flex-end; background: linear-gradient(135deg, #ff5c9d, #e91e63); color: #fff; }
+.takil-msg.theirs { align-self: flex-start; background: #fff; color: #3a162b; }
+.takil-msg img { max-width: 100%; border-radius: 12px; margin-top: 6px; display: block; }
+.takil-msg audio { width: 100%; margin-top: 6px; height: 32px; }
+
+.takil-msg-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  font-size: 10.5px;
+  opacity: 0.82;
+  margin-top: 5px;
+}
+.takil-save-btn {
+  border: none;
+  background: rgba(255, 255, 255, 0.28);
+  color: inherit;
+  border-radius: 999px;
+  padding: 2px 7px;
+  font-size: 10px;
+  cursor: pointer;
+}
+
+.takil-saved-strip {
+  background: rgba(255, 255, 255, 0.76);
+  border-radius: 14px;
+  padding: 8px 10px;
+  margin-bottom: 10px;
+  text-align: left;
+}
+.takil-saved-title { font-size: 11.5px; font-weight: 800; color: #ad1457; margin-bottom: 4px; }
+.takil-saved-list { display: flex; gap: 6px; overflow-x: auto; font-size: 11.5px; }
+.takil-saved-chip {
+  white-space: nowrap;
+  padding: 4px 9px;
+  border-radius: 999px;
+  background: #ffe4ec;
+  color: #880e4f;
+  font-weight: 600;
+}
+
+.takil-composer { display: flex; gap: 6px; align-items: center; }
+.takil-icon-btn {
+  width: 42px;
+  height: 42px;
+  border-radius: 14px;
+  border: 1.5px solid #f48fb1;
+  background: #fff;
+  color: #c2185b;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  font-size: 17px;
+}
+.takil-icon-btn.recording { background: #ff1744; color: #fff; border-color: #ff1744; }
